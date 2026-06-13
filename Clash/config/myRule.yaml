@@ -52,7 +52,7 @@ payload:
   - DOMAIN-SUFFIX,emos.prlo.de
   - DOMAIN-SUFFIX,sharepoint.com
   - DOMAIN-SUFFIX,sharepoint.cn
-  - DOMAIN-SUFFIX,emosstore.sbs
+#  - DOMAIN-SUFFIX,emosstore.sbs
   - DOMAIN-SUFFIX,147269358.xyz
   - DOMAIN-SUFFIX,137127.xyz
   - IP-CIDR,47.79.88.35/32,no-resolve
